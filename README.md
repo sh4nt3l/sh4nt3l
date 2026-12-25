@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="Nox" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/shokmoon?style=for-the-badge&label=STARS&color=000&labelColor=000" alt="Stars">
-  <img src="https://img.shields.io/github/followers/shokmoon?style=for-the-badge&label=FOLLOWERS&color=000&labelColor=000" alt="Followers">
+  <img src="https://img.shields.io/github/stars/sh4nt3l?style=for-the-badge&label=STARS&color=000&labelColor=000" alt="Stars">
+  <img src="https://img.shields.io/github/followers/sh4nt3l?style=for-the-badge&label=FOLLOWERS&color=000&labelColor=000" alt="Followers">
 </p>
 
 <h2 align="center">About Me</h2>
