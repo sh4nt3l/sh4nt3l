@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Nox" width="100%"></p>
+<p align="center"><img src="https://www.image2url.com/r2/default/images/1798380707993-41fa08b9-dd3c-400e-8f5f-c5e2242df4af.png" alt="Nox" width="100%"></p>
 
 <p align="center">
   <img src="https://img.shields.io/github/stars/sh4nt3l?style=for-the-badge&label=STARS&color=000&labelColor=000" alt="Stars">
